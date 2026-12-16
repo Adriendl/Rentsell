@@ -5195,6 +5195,29 @@
     "source": "https://www.laforet.com/agence-immobiliere/clichy/acheter/clichy/appartement-3-pieces-52621936"
   },
   {
+    "id": "21737238",
+    "city": "CLICHY (92110)",
+    "lat": 48.90348,
+    "lng": 2.305118,
+    "surface": 100,
+    "rooms": 4,
+    "price": 599000,
+    "images": [
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_clichy/catalog/images/pr_p/2/1/7/3/7/2/3/8/21737238a.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_clichy/catalog/images/pr_p/2/1/7/3/7/2/3/8/21737238b.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_clichy/catalog/images/pr_p/2/1/7/3/7/2/3/8/21737238c.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_clichy/catalog/images/pr_p/2/1/7/3/7/2/3/8/21737238d.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_clichy/catalog/images/pr_p/2/1/7/3/7/2/3/8/21737238e.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_clichy/catalog/images/pr_p/2/1/7/3/7/2/3/8/21737238f.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_clichy/catalog/images/pr_p/2/1/7/3/7/2/3/8/21737238g.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_clichy/catalog/images/pr_p/2/1/7/3/7/2/3/8/21737238h.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_clichy/catalog/images/pr_p/2/1/7/3/7/2/3/8/21737238i.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_clichy/catalog/images/pr_p/2/1/7/3/7/2/3/8/21737238j.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_clichy/catalog/images/pr_p/2/1/7/3/7/2/3/8/21737238k.jpg"
+    ],
+    "source": "https://www.laforet.com/agence-immobiliere/clichy/acheter/clichy/appartement-4-pieces-21737238"
+  },
+  {
     "id": "53065963",
     "city": "CLICHY (92110)",
     "lat": 48.90348,
@@ -5712,8 +5735,8 @@
   {
     "id": "53054017",
     "city": "CRETEIL (94000)",
-    "lat": 48.779045,
-    "lng": 2.459428,
+    "lat": 48.78909,
+    "lng": 2.451301,
     "surface": 86,
     "rooms": 4,
     "price": 262000,

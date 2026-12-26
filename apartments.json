@@ -5466,8 +5466,8 @@
   {
     "id": "53054017",
     "city": "CRETEIL (94000)",
-    "lat": 48.78909,
-    "lng": 2.451301,
+    "lat": 48.779045,
+    "lng": 2.459428,
     "surface": 86,
     "rooms": 4,
     "price": 262000,
@@ -5604,6 +5604,25 @@
       "https://laforetbusiness.laforet-intranet.com/office6/laforet_paris17villiers/catalog/images/pr_p/5/3/0/3/5/1/6/5/53035165f.jpg"
     ],
     "source": "https://www.laforet.com/agence-immobiliere/paris17levis/acheter/fontainebleau/appartement-1-piece-53035165"
+  },
+  {
+    "id": "53060228",
+    "city": "FONTENAY SOUS BOIS (94120)",
+    "lat": 48.85538,
+    "lng": 2.498503,
+    "surface": 51,
+    "rooms": 2,
+    "price": 189000,
+    "images": [
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris11bastille/catalog/images/pr_p/5/3/0/6/0/2/2/8/53060228a.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris11bastille/catalog/images/pr_p/5/3/0/6/0/2/2/8/53060228b.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris11bastille/catalog/images/pr_p/5/3/0/6/0/2/2/8/53060228c.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris11bastille/catalog/images/pr_p/5/3/0/6/0/2/2/8/53060228d.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris11bastille/catalog/images/pr_p/5/3/0/6/0/2/2/8/53060228e.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris11bastille/catalog/images/pr_p/5/3/0/6/0/2/2/8/53060228f.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_paris11bastille/catalog/images/pr_p/5/3/0/6/0/2/2/8/53060228g.jpg"
+    ],
+    "source": "https://www.laforet.com/agence-immobiliere/fontenaysousbois/acheter/fontenay-sous-bois/appartement-2-pieces-53060228"
   },
   {
     "id": "53046381",
@@ -12129,6 +12148,28 @@
       "https://laforetbusiness.laforet-intranet.com/office9/laforet_montpelliersud_jep/catalog/images/pr_p/5/2/9/8/0/1/9/8/52980198j.jpg"
     ],
     "source": "https://www.laforet.com/agence-immobiliere/montpelliersud/acheter/montpellier/appartement-3-pieces-52980198"
+  },
+  {
+    "id": "53082332",
+    "city": "MONTPELLIER (34070)",
+    "lat": 43.59805,
+    "lng": 3.866691,
+    "surface": 85,
+    "rooms": 4,
+    "price": 214000,
+    "images": [
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_montpelliersud_jep/catalog/images/pr_p/5/3/0/8/2/3/3/2/53082332a.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_montpelliersud_jep/catalog/images/pr_p/5/3/0/8/2/3/3/2/53082332b.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_montpelliersud_jep/catalog/images/pr_p/5/3/0/8/2/3/3/2/53082332c.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_montpelliersud_jep/catalog/images/pr_p/5/3/0/8/2/3/3/2/53082332d.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_montpelliersud_jep/catalog/images/pr_p/5/3/0/8/2/3/3/2/53082332e.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_montpelliersud_jep/catalog/images/pr_p/5/3/0/8/2/3/3/2/53082332f.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_montpelliersud_jep/catalog/images/pr_p/5/3/0/8/2/3/3/2/53082332g.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_montpelliersud_jep/catalog/images/pr_p/5/3/0/8/2/3/3/2/53082332h.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_montpelliersud_jep/catalog/images/pr_p/5/3/0/8/2/3/3/2/53082332i.jpg",
+      "https://laforetbusiness.laforet-intranet.com/office9/laforet_montpelliersud_jep/catalog/images/pr_p/5/3/0/8/2/3/3/2/53082332j.jpg"
+    ],
+    "source": "https://www.laforet.com/agence-immobiliere/montpelliersud/acheter/montpellier/appartement-4-pieces-53082332"
   },
   {
     "id": "52918194",
